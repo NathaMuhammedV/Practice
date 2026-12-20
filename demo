@@ -1,1 +1,5 @@
 highlighting
+
+listing branches - git branch
+
+git switch -c new
